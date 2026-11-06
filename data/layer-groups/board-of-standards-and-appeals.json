@@ -39,7 +39,9 @@
         }
       },
       "tooltipable": true,
-      "tooltipTemplate": "{{{street_number}}} {{{street_address}}}, {{{borough}}}"
+      "tooltipTemplate": "{{{street_number}}} {{{street_address}}}, {{{borough}}}",
+      "clickable": true,
+      "highlightable": true
     }
   ]
 }
