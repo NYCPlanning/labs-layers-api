@@ -24,7 +24,7 @@
     },
     {
       "id": "special-purpose-subdistricts",
-      "sql": "SELECT the_geom_webmercator, cartodb_id AS id, cartodb_id, splbl, spname, subdist FROM dcp_special_purpose_subdistricts",
+      "sql": "SELECT the_geom_webmercator, cartodb_id AS id, cartodb_id, sdlbl, sdname, subdist FROM dcp_special_purpose_subdistricts",
       "dataPipeline": true
     },
     {
