@@ -58,7 +58,7 @@
       "highlightable": true,
       "clickable": true,
       "tooltipable": true,
-      "tooltipTemplate": "{{{spname}}} - {{{subdist}}}"
+      "tooltipTemplate": "{{{sdname}}} - {{{subdist}}}"
     }
   ]
 }
