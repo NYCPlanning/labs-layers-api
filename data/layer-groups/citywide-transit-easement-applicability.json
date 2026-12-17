@@ -1,7 +1,7 @@
 {
-  "id": "zoning-for-accessibility",
+  "id": "citywide-transit-easement-applicability",
   "legend": {
-    "label": "Zoning For Accessibility",
+    "label": "Citywide Transit Easement Applicability",
     "tooltip": "Transit-adjacent areas where applicable developments and enlargements require additional consultation with the MTA or relevant transit agencies.",
     "infolink": "https://zr.planning.nyc.gov/article-vi/chapter-6"
   },
@@ -12,7 +12,7 @@
         "id": "zfa-line",
         "type": "line",
         "source": "supporting-zoning",
-        "source-layer": "zoning-for-accessibility",
+        "source-layer": "citywide-transit-easement-applicability",
         "paint": {
           "line-width": {
             "stops": [
@@ -43,7 +43,7 @@
         "id": "zfa-fill",
         "type": "fill",
         "source": "supporting-zoning",
-        "source-layer": "zoning-for-accessibility",
+        "source-layer": "citywide-transit-easement-applicability",
         "paint": {
           "fill-color": "rgba(218, 2, 200, 0.15)",
           "fill-antialias": true
